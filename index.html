@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Candy Cascade Blitz</title>
+
+<meta name="description" content="Play Candy Cascade Blitz, an original HTML5 candy puzzle game with colorful graphics, combo chains, and endless fun.">
+
+<meta name="theme-color" content="#ff5fa2">
+
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+
+<link rel="icon" href="icons/icon-192.png">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🍬 Candy Cascade Blitz</h1>
+
+<p>
+Swap colorful candies, create massive combo chains,
+beat your high score!
+</p>
+
+</header>
+
+<main>
+
+<div class="game-wrapper">
+
+<div class="score-panel">
+
+<div class="card">
+<span>Score</span>
+<h2 id="score">0</h2>
+</div>
+
+<div class="card">
+<span>Combo</span>
+<h2 id="combo">x1</h2>
+</div>
+
+<div class="card">
+<span>Moves</span>
+<h2 id="moves">30</h2>
+</div>
+
+<div class="card">
+<span>Best</span>
+<h2 id="best">0</h2>
+</div>
+
+</div>
+
+<canvas
+id="gameCanvas"
+width="640"
+height="640">
+</canvas>
+
+<div class="controls">
+
+<button id="newGame">
+New Game
+</button>
+
+<button id="shuffle">
+Shuffle
+</button>
+
+<button id="sound">
+🔊
+</button>
+
+</div>
+
+</div>
+
+</main>
+
+<footer>
+
+<p>
+
+© 2026 Candy Cascade Blitz
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
